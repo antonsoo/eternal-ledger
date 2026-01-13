@@ -1,2 +1,2 @@
-2026-01-11
+2026-01-13
 motif: MEANDER (current year, 94 cells @ 209)
